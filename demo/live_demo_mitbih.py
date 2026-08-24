@@ -184,7 +184,10 @@ def siapkan(dari_lokal: str | None = None) -> int:
                 "lisensi": "ODC-BY 1.0",
             }]
         ).to_csv(f, index=False, lineterminator="\n")
-    (DEMO_DIR / "SUMBER.md").write_text(SUMBER_MD, encoding="utf-8")
+    # newline="\n": paksa LF di semua OS (kategori bug yang sama dengan
+    # perbaikan to_csv() di atas -- Path.write_text() juga menerjemahkan
+    # \n jadi \r\n di Windows kalau tidak diberi newline eksplisit).
+    (DEMO_DIR / "SUMBER.md").write_text(SUMBER_MD, encoding="utf-8", newline="\n")
 
     print(f"\nTertulis: {CSV_DEMO.relative_to(AKAR)} ({CSV_DEMO.stat().st_size // 1024} KB)")
     print(f"Tertulis: {CSV_ACUAN.relative_to(AKAR)}")

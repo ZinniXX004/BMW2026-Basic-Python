@@ -25,6 +25,6 @@ Total 100 poin. Penilai: pemateri dan asisten Materi I.
 
 ## Catatan untuk penilai
 
-1. Periksa akurasi BPM dengan menjalankan `solutions/signal_utils_solution.py` pada berkas peserta, bukan dengan memercayai angka di laporan.
+1. Periksa akurasi BPM dengan menjalankan `solutions/signal_utils_solution.py` pada berkas peserta, bukan dengan memercayai angka di laporan. Berkas `signal_utils.py` peserta ada di ZIP yang mereka kumpulkan bersama PDF — timpa ke salinan lokal repo peserta lalu jalankan `pytest`/`tools/uji_cepat.py` langsung.
 2. Toleransi KPP adalah ±5 BPM, lebih longgar daripada ±3 BPM saat sesi, karena peserta bekerja tanpa pendampingan.
 3. Penalaran fisiologis yang benar dengan angka yang sedikit meleset lebih bernilai daripada angka tepat tanpa penjelasan. Berikan komentar tertulis, bukan hanya angka.

@@ -145,7 +145,7 @@ BMW2026-Basic-Python/
 
 ## Yang belum ada di sini, dan kenapa
 
-Satu folder sengaja tidak ikut: **kunci jawaban CP2**. Ia tinggal di repositori internal pemateri sampai sesi simulasi hari-1 selesai, lalu dipindahkan ke sini apa adanya.
+Satu folder sengaja tidak ikut: **kunci jawaban CP2**. Ia tinggal di repositori internal pemateri sampai **KPP dinilai dan sesi presentasi peserta selesai**, lalu dipindahkan ke sini apa adanya. Ini sengaja ditunda melewati sesi simulasi karena KPP memakai fungsi yang sama persis (`find_r_peaks`, `hitung_bpm`) — merilis kuncinya lebih awal berarti KPP tinggal disalin, bukan dikerjakan sendiri.
 
 Alasannya sederhana: nilai latihan ini ada di 25 menit kamu bergelut sendiri dengan ambang adaptif dan *refractory period*. Kalau kuncinya sudah nangkring di tab sebelah, otak cenderung memilih jalan pintas — bukan karena kamu tidak niat, tapi karena begitulah cara kerja godaan.
 
@@ -159,7 +159,7 @@ python tools/uji_cepat.py                    # pemeriksaan menyeluruh isi repo
 
 `data/reference_bpm.csv` berisi BPM acuan kedelapan dataset, jadi kebenaran kodemu bisa diverifikasi angka per angka — tanpa perlu mengintip.
 
-**Setelah 22 Agustus 2026**, folder `solutions/` akan muncul di repo ini berisi dua implementasi (manual dan versi `scipy.signal.find_peaks`) plus tabel pembanding di seluruh dataset. Waktu itu, bandingkan pendekatanmu dengan keduanya; itu bagian belajar yang paling tajam.
+**Setelah KPP dinilai dan sesi presentasi peserta selesai**, folder `solutions/` akan muncul di repo ini berisi dua implementasi (manual dan versi `scipy.signal.find_peaks`) plus tabel pembanding di seluruh dataset. Waktu itu, bandingkan pendekatanmu dengan keduanya; itu bagian belajar yang paling tajam.
 
 ## Test otomatis: cara lain melihat kemajuanmu
 
@@ -285,7 +285,7 @@ Ini alasan tiap detektor wajib divalidasi ke nilai acuan, bukan cuma dipastikan 
 
 ## Tugas rumah (KPP)
 
-Semua ketentuannya ada di [kpp/INSTRUKSI_KPP.md](kpp/INSTRUKSI_KPP.md) dan [kpp/RUBRIK_PENILAIAN.md](kpp/RUBRIK_PENILAIAN.md). Tenggat 7 hari setelah hari-1. Eksperimen dengan data PhysioNet bisa diajukan sebagai bonus maksimum +5.
+Semua ketentuannya ada di [kpp/INSTRUKSI_KPP.md](kpp/INSTRUKSI_KPP.md) dan [kpp/RUBRIK_PENILAIAN.md](kpp/RUBRIK_PENILAIAN.md). Tenggat Jumat, 28 Agustus 2026, pukul 23.59 WIB. Eksperimen dengan data PhysioNet bisa diajukan sebagai bonus maksimum +5.
 
 ## Lisensi dan atribusi data
 

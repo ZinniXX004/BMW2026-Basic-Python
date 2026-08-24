@@ -1,6 +1,6 @@
 # KPP — Kertas Pengembangan Peserta (Materi I: Python)
 
-**Batas pengumpulan:** 7 hari setelah hari-1 (H+7 dari 22 Agustus 2026), pukul 23.59 WIB.
+**Batas pengumpulan:** Jumat, 28 Agustus 2026, pukul 23.59 WIB.
 **Bobot:** individu. **Total nilai:** 100 poin.
 
 ## Tujuan
@@ -38,16 +38,18 @@ python data/make_dataset.py
 
 ## Format pengumpulan
 
-Satu berkas PDF bernama `KPP_MateriI_<NRP>_<Nama>.pdf`, berisi:
+Kumpulkan lewat Google Form yang dibagikan panitia Ilprof. Form meminta dua tautan terpisah — siapkan dua-duanya sebelum mengisi form:
+
+**1. Berkas PDF** bernama `KPP_MateriI_<NRP>_<Nama>.pdf`, diunggah ke Google Drive (akses "Anyone with the link can view"), berisi:
 
 1. Identitas: nama, NRP, angkatan, berkas dataset yang dipakai.
 2. Tabel hasil analisis (poin 2).
 3. Tangkapan layar dashboard (poin 3).
 4. Tabel eksperimen parameter dan penjelasannya (poin 4).
-5. Refleksi (poin 5).
-6. Lampiran: potongan kode `find_r_peaks` dan `hitung_bpm` milikmu.
+5. Refleksi (poin 5) — tulis di sini, **jangan** diulang di Google Form.
+6. Lampiran: potongan kode `find_r_peaks` dan `hitung_bpm` milikmu (untuk dibaca manusia, bukan dijalankan — berkas yang benar-benar dijalankan ada di ZIP, lihat di bawah).
 
-Unggah ke tautan pengumpulan yang dibagikan panitia Ilprof.
+**2. Berkas ZIP** berisi **persis dua file**: `src/signal_utils.py` dan `src/app_dashboard.py` milikmu, tanpa folder pembungkus tambahan. Ini yang benar-benar dijalankan penilai untuk memverifikasi kodemu bekerja — potongan kode di PDF saja tidak cukup untuk itu. Unggah ke Google Drive dengan akses yang sama, lalu tempel link-nya di form.
 
 ## Aturan integritas
 
