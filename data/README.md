@@ -1,10 +1,12 @@
 # data/
 
-Folder ini **kosong secara sengaja** sampai kamu menjalankan generator dataset:
+Sebagian besar folder ini **kosong secara sengaja** sampai kamu menjalankan generator dataset:
 
 ```bash
 python data/make_dataset.py
 ```
+
+Pengecualian: `data/demo/` sudah terisi data MIT-BIH asli sejak kamu meng-*clone* repo ini (dibutuhkan pemateri untuk live demo tanpa internet) — bukan hasil generator, dan memang sengaja ikut ter-*commit*.
 
 ## Mengapa dibangkitkan, bukan disimpan?
 

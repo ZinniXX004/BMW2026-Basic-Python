@@ -110,7 +110,9 @@ def main() -> None:
             continue
         target = KELUARAN / nama
         target.write_text(
-            json.dumps(bangun(sumber), indent=1, ensure_ascii=False), encoding="utf-8"
+            json.dumps(bangun(sumber), indent=1, ensure_ascii=False),
+            encoding="utf-8",
+            newline="\n",
         )
         print(f"Dibuat : notebooks/otomatis/{nama}")
         dibuat += 1

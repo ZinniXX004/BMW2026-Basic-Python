@@ -1,6 +1,6 @@
 # TROUBLESHOOTING
 
-Enam kegagalan yang paling sering terjadi, beserta penanganannya. Coba solusi di sini sebelum memanggil asisten.
+Delapan kegagalan yang paling sering terjadi, beserta penanganannya. Coba solusi di sini sebelum memanggil asisten.
 
 ## 1. `python` tidak dikenali (Windows)
 
