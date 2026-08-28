@@ -95,7 +95,8 @@ def find_r_peaks(
     for i in range(1, x.size - 1):
         # TODO (CP2-a): tambahkan indeks i ke kandidat bila x[i] melebihi ambang
         # DAN x[i] lebih besar dari x[i - 1] serta x[i + 1].
-        pass
+        if x[i] > ambang and x[i] > x[i - 1] and x[i] > x[i + 1]:
+            kandidat.append(i)
 
     puncak: list[int] = []
     for indeks in kandidat:
@@ -104,7 +105,13 @@ def find_r_peaks(
         # Jika jarak ke puncak terakhir kurang dari jarak_min, simpan hanya yang
         # amplitudonya lebih besar (ganti puncak terakhir bila perlu).
         # Selain itu, tambahkan sebagai puncak baru.
-        pass
+        if not puncak:
+            puncak.append(indeks)
+        elif indeks - puncak[-1] < jarak_min:
+            if x[indeks] > x[puncak[-1]]:
+                puncak[-1] = indeks
+        else:
+            puncak.append(indeks)
 
     return np.asarray(puncak, dtype=int)
 
@@ -123,7 +130,8 @@ def hitung_bpm(puncak: np.ndarray, fs: int) -> float:
     if puncak.size < 2:
         return float("nan")
     # TODO (CP2-c): hitung interval RR, lalu kembalikan 60 / rata-rata RR.
-    return float("nan")
+    rr = np.diff(puncak) / fs
+    return float(60.0 / np.mean(rr))
 
 
 def hitung_sdnn_ms(puncak: np.ndarray, fs: int) -> float:
